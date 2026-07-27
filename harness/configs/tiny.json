@@ -1,0 +1,12 @@
+{
+  "vocab_size": 50,
+  "d_model": 64,
+  "n_layer": 2,
+  "n_head": 4,
+  "max_T": 64,
+  "lr": 3e-3,
+  "batch": 4,
+  "block": 16,
+  "seed": 0,
+  "_note": "CPU-tiny by design. Everything the graders probe fits in <1s on one core."
+}
